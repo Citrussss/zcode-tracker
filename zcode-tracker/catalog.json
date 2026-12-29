@@ -359,6 +359,18 @@
       "detected_at": "2026-12-15T21:06:49Z",
       "filename": "ZCode-4.2.1-win-x64.exe",
       "artifact_dir": "downloads"
+    },
+    "4.2.3": {
+      "version": "4.2.3",
+      "platform": "windows-x64",
+      "url": "https://cdn-zcode.z.ai/zcode/electron/releases/4.2.3/windows-x64/ZCode-4.2.3-win-x64.exe",
+      "url_format": "new",
+      "sha512": "o6Kle7X2M2pnYBk/IyUMXFO94O1ePoAveLuMMeJeVPlBhC1eEi0hSH5+DwaJa7CGsoFvLo8n7pijPGpHd1TBVA==",
+      "size": 238881432,
+      "release_date": "2026-12-29T02:48:52.679Z",
+      "detected_at": "2026-12-29T09:01:43Z",
+      "filename": "ZCode-4.2.3-win-x64.exe",
+      "artifact_dir": "downloads"
     }
   }
 }
